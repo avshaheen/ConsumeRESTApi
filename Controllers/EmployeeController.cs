@@ -71,7 +71,7 @@ namespace EmployeeDetails.Controllers
                 //whether the employee is above or below average salary
                 foreach (var i in obj)
                 {
-                    var salary = i.employee_age;
+                    var salary = i.employee_salary;
 
                     if (salary >= AverageSalary)
                     {
